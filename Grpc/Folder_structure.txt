@@ -1,0 +1,12 @@
+grpc-weather/
+ ├── src/
+ │   ├── main/
+ │   │   ├── proto/
+ │   │   │    └── weather.proto
+ │   │   ├── java/
+ │   │   │    ├── com/example/server/ServerApplication.java
+ │   │   │    └── com/example/client/ClientApplication.java
+ │   │   └── resources/
+ │   │        ├── application.properties   (for server)
+ │   │        └── client.properties        (for client)
+ └── pom.xml

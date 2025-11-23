@@ -1,0 +1,20 @@
+# Update system
+sudo apt update
+
+# Install compiler
+sudo apt install build-essential
+
+# Open VS Code
+code .
+
+# Compile UDP server
+gcc udpserver.c -o server
+
+# Compile UDP client
+gcc udpclient.c -o client
+
+# Run server (Terminal 1)
+./server
+
+# Run client (Terminal 2)
+./client 127.0.0.1

@@ -1,0 +1,15 @@
+mkdir docker-java-app
+cd docker-java-app
+
+docker login
+
+# Create HelloWorld.java manually in editor
+
+javac HelloWorld.java
+java HelloWorld
+
+# Create Dockerfile manually
+
+docker build -t hello-java-app .
+docker run hello-java-app
+docker ps -a

@@ -1,0 +1,28 @@
+# Update
+sudo apt update
+
+# Install compiler
+sudo apt install build-essential
+
+# Open VS Code
+code .
+
+# Compile
+gcc sockopts.c -o sockopts
+
+# Run
+./sockopts
+
+
+
+OUTPUT YOU WILL SEE (example)
+set SO_KEEPALIVE 1
+SO_KEEPALIVE ON
+SO_LINGER is 0
+SO_LINGER to 1
+SO_LINGER is 1
+send buffer to 100
+send buffer = 100
+recv buffer to 100
+receive buffer = 100
+Nagle's algo OFF
